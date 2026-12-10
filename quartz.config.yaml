@@ -1,0 +1,30 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+extends: default
+
+configuration:
+  pageTitle: Yumu.log
+  locale: zh-CN
+  baseUrl: notes.yumuzhihan.top
+  links:
+    markdownLinkResolution: shortest
+
+plugins:
+  - source: "@quartz-community/obsidian-flavored-markdown"
+    enabled: true
+    options:
+      wikilinks: true
+  - source: "@quartz-community/explorer"
+    options:
+      title: 目录
+  - source: "@quartz-community/table-of-contents"
+    layout:
+      display: desktop-only
+  - source: "@quartz-community/tag-list"
+    enabled: true
+  - source: "@quartz-community/note-properties"
+    enabled: false
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/yumuzhihan
+        Discord Community: null
